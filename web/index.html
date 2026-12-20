@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinScope · 新能源财报研究台</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#ask"><svg viewBox="0 0 36 36" width="34" aria-hidden="true"><path d="M2 26 13 6H34L30 13H17L8 30H2Z" fill="#69f0c9"/><path d="M11 30 19 16H29L25 23H22L18 30Z" fill="#b7ffdf"/></svg>FinScope</a>
+<nav><a href="#ask" class="chosen">研究问答</a><a href="#compare">指标对比</a><a href="#library">年报库</a><a href="#review">评测记录</a></nav>
+<div class="live"><span id="health"></span><span id="running">正在连接</span><i></i>FY 2025</div></div></header>
+<main class="wrap">
+<section id="ask" class="view">
+<div class="hero"><svg id="signal" viewBox="0 0 720 170" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="head"><div class="eyebrow"><em></em> EQUITY RESEARCH <span>/</span> A 股</div><h1>新能源财报研究台</h1><div id="counts"></div></div>
+</div>
+<form id="search" role="search"><div class="select"><div class="icon" data-icon="layers"></div><select id="company" aria-label="选择检索公司"><option value="">全部公司</option></select></div>
+<input id="question" type="search" maxlength="320" aria-label="年报问题" placeholder="输入问题，比较经营指标，或查找管理层的解释…" autocomplete="off"><button class="go" id="go">提问<span data-icon="arrow"></span></button></form>
+<div class="examples"><span>试一试</span><button data-sample="0">研发强度对比</button><button data-sample="1">营收增速前三</button><button data-sample="2">宁德时代境外收入</button><button data-sample="3">汇率风险管理</button></div>
+<div id="message" role="status"></div>
+<div class="workspace" id="workspace"><article class="panel answer"><div class="shimmer"></div></article><aside class="panel evidence"></aside></div>
+</section>
+<section id="compare" class="view" hidden><div class="title"><div><div class="eyebrow"><em></em> COMPANY SCREENING</div><h1>指标对比</h1></div><div class="right"><select id="industry" aria-label="行业范围"><option value="">全部行业组</option></select><select id="measure" aria-label="比较指标"></select><button id="order">从高到低 ↓</button></div></div>
+<p class="hint">统一使用 2025 年年报中的上年可比值。点击指标可查看对应原表。</p><div class="panel" id="grid"></div></section>
+<section id="library" class="view" hidden><div class="title"><div><div class="eyebrow"><em></em> DOCUMENT LIBRARY</div><h1>年报库</h1></div><input id="filter" placeholder="搜索名称、股票代码或行业" aria-label="搜索公司"></div><p class="hint">巨潮资讯公开披露的 2025 年年度报告全文。页码对应 PDF 文件中的物理页。</p><div id="books"></div></section>
+<section id="review" class="view" hidden><div class="title"><div><div class="eyebrow"><em></em> RETRIEVAL AUDIT</div><h1>评测记录</h1></div></div><div id="audit"></div></section>
+<footer><span>FinScope　/　新能源产业链 · 2025 年度报告</span><span>来源　巨潮资讯　 ·　 本机检索　 ·　 仅供研究</span></footer>
+</main>
+<dialog id="viewer"><div class="vbar"><strong id="vname"></strong><div class="right"><button id="prev" aria-label="上一页">←</button><span id="pg"></span><button id="next" aria-label="下一页">→</button><a id="vlink" target="_blank" rel="noreferrer">原始 PDF ↗</a><button id="close" aria-label="关闭">✕</button></div></div><div id="paper"><img id="scan" alt="年报原始页面"></div></dialog>
+<script src="/ui.js"></script></body></html>
