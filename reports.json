@@ -1,0 +1,122 @@
+[
+  {
+    "code": "300750",
+    "name": "宁德时代",
+    "group": "整车与电池",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF",
+    "sha256": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9"
+  },
+  {
+    "code": "002594",
+    "name": "比亚迪",
+    "group": "整车与电池",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+    "sha256": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b"
+  },
+  {
+    "code": "300014",
+    "name": "亿纬锂能",
+    "group": "整车与电池",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045391.PDF",
+    "sha256": "3bee0ca9a6232c60c53f195d078446a45fd4941bd997258b474cebe835eea3b8"
+  },
+  {
+    "code": "002074",
+    "name": "国轩高科",
+    "group": "整车与电池",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225254220.pdf",
+    "sha256": "2a255f70026f280deb60691a7937b662615a1b1addb2ce379a56e95698e358fb"
+  },
+  {
+    "code": "002460",
+    "name": "赣锋锂业",
+    "group": "锂电材料",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059953.PDF",
+    "sha256": "80b32c84cfb34719e8720f9079e17c205f5a9cebb91daca3c6c7a1741eb7d70f"
+  },
+  {
+    "code": "002466",
+    "name": "天齐锂业",
+    "group": "锂电材料",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225044817.PDF",
+    "sha256": "01a95a85fe6da381bbdcdd480eb85f6005f8e9ee5eb8c1f9caf24cbe28dbe793"
+  },
+  {
+    "code": "002812",
+    "name": "恩捷股份",
+    "group": "锂电材料",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-04-23",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225148267.PDF",
+    "sha256": "99206da4fa5fe3aea264af0e17b41dc69a2cdaa1292ecd6f1d61927eb347f685"
+  },
+  {
+    "code": "002709",
+    "name": "天赐材料",
+    "group": "锂电材料",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-03-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002090.PDF",
+    "sha256": "81877607987489f2454c2128180e0427ad871e44f8cbc9fe3d3e931776b8e4a3"
+  },
+  {
+    "code": "601012",
+    "name": "隆基绿能",
+    "group": "光伏与逆变器",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF",
+    "sha256": "10233740d54740b89dfd772eecac5f04d8fef639489acd3b18b1a35e81bce2c1"
+  },
+  {
+    "code": "300274",
+    "name": "阳光电源",
+    "group": "光伏与逆变器",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-04-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225066678.PDF",
+    "sha256": "81e61708dfe569a1c6ec947934824750998c9deca8bc8fd62acfd8eac8e87d7a"
+  },
+  {
+    "code": "002459",
+    "name": "晶澳科技",
+    "group": "光伏与逆变器",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "published": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249462.PDF",
+    "sha256": "086bd3fdb3e8afb73491c0cc273bc90d2f3b17b55b6408da99c2d45c1979aa84"
+  },
+  {
+    "code": "600438",
+    "name": "通威股份",
+    "group": "光伏与逆变器",
+    "year": 2025,
+    "title": "通威股份有限公司2025年年度报告",
+    "published": "2026-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259224.PDF",
+    "sha256": "f0bd49a42e0cc42ea8766a6a8b10c70b912904788c4e69a03a9051ff29f4c2e0"
+  }
+]
